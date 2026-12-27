@@ -1,0 +1,8 @@
+{
+  "name": "حلبة الليل",
+  "description": "لعبة قتال عربية ثلاثية الأبعاد مستوحاة من الأنمي بنظام أفضل من ثلاث جولات، مع مؤثرات صوتية قتالية متطورة وتوسعة مجال وشخصيات مفصلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
